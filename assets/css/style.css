@@ -424,7 +424,7 @@ html.lenis, html.lenis body { height: auto; }
 .org__role { font-size: .88rem; font-weight: 500; color: var(--brass-l); }
 .org__name { margin-top: 8px; font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); font-weight: 700; color: var(--cream); }
 .org__stem { width: 1px; height: 44px; margin: 0 auto; background: var(--brass); }
-.org__cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); position: relative; padding-top: 28px; border-top: 1px solid var(--brass); }
+.org__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 24px); position: relative; padding-top: 28px; border-top: 1px solid var(--brass); }
 .org__col { position: relative; }
 .org__col::before { content: ""; position: absolute; top: -28px; inset-inline-start: 50%; width: 1px; height: 28px; background: var(--brass); }
 .org__g { padding: 10px 0; text-align: center; font-size: .95rem; font-weight: 700; color: var(--slate); background: var(--paper); border: 1px solid var(--line-2); }
@@ -432,7 +432,7 @@ html.lenis, html.lenis body { height: auto; }
 .org__col li { padding: 14px 16px; text-align: center; border-bottom: 1px solid var(--line-2); }
 .org__col h3 { font-size: 1.05rem; font-weight: 700; color: var(--slate); }
 .org__col li p { margin-top: 2px; font-size: .84rem; color: var(--brass-d); }
-@media (max-width: 900px) { .org__cols { grid-template-columns: 1fr 1fr; border-top: 0; padding-top: 0; } .org__col::before { display: none; } .org__stem { height: 28px; } }
+@media (max-width: 900px) { .org__cols { grid-template-columns: 1fr; border-top: 0; padding-top: 0; } .org__col::before { display: none; } .org__stem { height: 28px; } }
 @media (max-width: 620px) { .org__top { flex-direction: column; } .org__cols { grid-template-columns: 1fr; } }
 
 /* ---------- الخدمات ---------- */
